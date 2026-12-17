@@ -1,0 +1,6 @@
+{
+  "name": "Harbor Health",
+  "description": "Harbor Health patient portal for appointment booking, clinician discovery, medical records, and prescription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

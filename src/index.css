@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #1B6E3A;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F3DC;
+  --color-on-success-container: #0B3D1D;
+  --color-warning: #8D4F00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFEEE2;
+  --color-on-warning-container: #4B2700;
+
+  --color-light-primary: #005541;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1F6E58;
+  --color-light-on-primary-container: #A2EDD1;
+  --color-light-secondary: #8D4F00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FCA550;
+  --color-light-on-secondary-container: #6F3D00;
+  --color-light-tertiary: #763730;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #934E46;
+  --color-light-on-tertiary-container: #FFD4CE;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F7FAF6;
+  --color-light-on-background: #181C1B;
+  --color-light-surface: #F7FAF6;
+  --color-light-surface-dim: #D8DBD7;
+  --color-light-surface-bright: #F7FAF6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F1;
+  --color-light-surface-container: #ECEFEB;
+  --color-light-surface-container-high: #E6E9E5;
+  --color-light-surface-container-highest: #E0E3E0;
+  --color-light-on-surface: #181C1B;
+  --color-light-surface-variant: #DAE5DF;
+  --color-light-on-surface-variant: #3F4944;
+  --color-light-outline: #6F7974;
+  --color-light-outline-variant: #BEC9C3;
+  --color-light-inverse-surface: #2D312F;
+  --color-light-inverse-on-surface: #EEF1EE;
+  --color-light-inverse-primary: #8AD5BA;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Rubik", sans-serif;
+  --font-body: "Rubik", sans-serif;
+  --font-label: "Rubik", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

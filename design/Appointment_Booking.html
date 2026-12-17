@@ -1,0 +1,657 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Booking — Harbor Health</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8fb04ac470f54a4e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F3DC',
+        'on-success-container': '#0B3D1D',
+        'warning': '#8D4F00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEE2',
+        'on-warning-container': '#4B2700',
+        'light-primary': '#005541',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F6E58',
+        'light-on-primary-container': '#A2EDD1',
+        'light-secondary': '#8D4F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCA550',
+        'light-on-secondary-container': '#6F3D00',
+        'light-tertiary': '#763730',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934E46',
+        'light-on-tertiary-container': '#FFD4CE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181C1B',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D8DBD7',
+        'light-surface-bright': '#F7FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F1',
+        'light-surface-container': '#ECEFEB',
+        'light-surface-container-high': '#E6E9E5',
+        'light-surface-container-highest': '#E0E3E0',
+        'light-on-surface': '#181C1B',
+        'light-surface-variant': '#DAE5DF',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7974',
+        'light-outline-variant': '#BEC9C3',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF1EE',
+        'light-inverse-primary': '#8AD5BA',
+        'dark-primary': '#8AD5BA',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#1F6E58',
+        'dark-on-primary-container': '#A2EDD1',
+        'dark-secondary': '#FFB877',
+        'dark-on-secondary': '#4B2700',
+        'dark-secondary-container': '#9F5900',
+        'dark-on-secondary-container': '#FFE8D7',
+        'dark-tertiary': '#FFB4AA',
+        'dark-on-tertiary': '#561E19',
+        'dark-tertiary-container': '#934E46',
+        'dark-on-tertiary-container': '#FFD4CE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3E0',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A38',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1B',
+        'dark-surface-container': '#1C201E',
+        'dark-surface-container-high': '#272B29',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3E0',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C3',
+        'dark-outline': '#89938E',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E0E3E0',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#1A6A55',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Rubik"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Rubik"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- App Shell Header (Matches Patient Portal) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-8">
+          <a href="../patient-dashboard/PatientDashboard.html" class="flex items-center gap-2.5 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_hospital</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Harbor Health</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+            <a href="../patient-dashboard/PatientDashboard.html" class="px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </a>
+            <a href="#find-doctors" class="px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Find doctors</span>
+            </a>
+            <a href="#appointments" aria-current="page" class="px-3 py-2 rounded bg-light-surface-variant text-light-primary font-body text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Appointments</span>
+            </a>
+            <a href="#medical-history" class="px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Medical history</span>
+            </a>
+            <a href="#prescriptions" class="px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Prescriptions</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-body text-label-md">
+            <span data-design-text-token="label-md">Patient</span>
+          </span>
+
+          <div class="relative">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant hover:bg-light-surface-container-high hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2.5 pl-3 border-l border-light-outline-variant">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-md" aria-hidden="true">
+              <span data-design-text-token="label-md">PN</span>
+            </span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">[Patient Name]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-8 flex flex-col gap-6">
+
+      <!-- UI Prototype Notice Banner -->
+      <div role="status" class="bg-light-surface-container-low border border-light-outline-variant rounded-md px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">info</span>
+          <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+            UI Prototype Only — Enter your own appointment details below. No real booking, reminders, or database storage is connected.
+          </span>
+        </div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-body text-label-md shrink-0">
+          <span data-design-text-token="label-md">Prototype mode</span>
+        </span>
+      </div>
+
+      <!-- Breadcrumbs & Page Title -->
+      <div class="flex flex-col gap-3">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-sm text-light-on-surface-variant">
+          <a href="../patient-dashboard/PatientDashboard.html" class="hover:text-light-primary focus-visible:outline-none focus-visible:underline">
+            <span data-design-text-token="body-sm">Patient dashboard</span>
+          </a>
+          <span aria-hidden="true">/</span>
+          <span class="text-light-on-surface" data-design-text-token="body-sm">Book an appointment</span>
+        </nav>
+
+        <div class="flex flex-col gap-1">
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Book an appointment</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Choose a doctor, select an available time slot, and review your details before confirming.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step Indicator -->
+      <nav aria-label="Booking progress" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4">
+        <ol class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <li>
+            <button type="button" id="step-tab-1" class="w-full flex items-center gap-3 p-2.5 rounded bg-light-surface-variant text-light-primary text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">1</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Doctor &amp; visit type</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" id="step-tab-2" class="w-full flex items-center gap-3 p-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">2</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Date, time &amp; notes</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" id="step-tab-3" class="w-full flex items-center gap-3 p-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">3</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Review &amp; confirm</span>
+            </button>
+          </li>
+        </ol>
+      </nav>
+
+      <!-- Inline Validation Alert (Hidden by default) -->
+      <div id="booking-error-banner" hidden role="alert" class="bg-light-error-container border border-light-error rounded-md p-4 flex items-start gap-3">
+        <span class="material-symbols-outlined text-light-error text-title-lg shrink-0 mt-0.5" aria-hidden="true">error</span>
+        <div class="flex flex-col gap-0.5">
+          <span class="font-body text-title-sm text-light-on-error-container" data-design-text-token="title-sm">Required details missing</span>
+          <span id="booking-error-text" class="font-body text-body-sm text-light-on-error-container" data-design-text-token="body-sm">Please complete the required fields before continuing.</span>
+        </div>
+      </div>
+
+      <!-- STEP 1: Doctor & Consultation Type -->
+      <section id="step-panel-1" aria-labelledby="step-1-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-6">
+        <div class="flex flex-col gap-1">
+          <h2 id="step-1-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Step 1: Select doctor and visit type</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Enter a doctor name or choose a placeholder profile below.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Doctor name</span>
+            <input id="booking-doctor-name" type="text" placeholder="Enter doctor name" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Specialty</span>
+            <select id="booking-specialty" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+              <option value>Select specialty</option>
+              <option value="General Practice">General Practice</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Dermatology">Dermatology</option>
+              <option value="Pediatrics">Pediatrics</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Quick-fill placeholder options</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" data-quick-doctor="[Doctor Name A]" data-quick-specialty="General Practice" class="quick-doctor-btn text-left p-4 rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">[Doctor Name A — Placeholder]</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">General Practice · In-person or Video</span>
+              </div>
+              <span class="font-body text-label-md text-light-primary" data-design-text-token="label-md">Select</span>
+            </button>
+
+            <button type="button" data-quick-doctor="[Doctor Name B]" data-quick-specialty="Cardiology" class="quick-doctor-btn text-left p-4 rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">[Doctor Name B — Placeholder]</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cardiology · Video consultation</span>
+              </div>
+              <span class="font-body text-label-md text-light-primary" data-design-text-token="label-md">Select</span>
+            </button>
+          </div>
+        </div>
+
+        <fieldset class="flex flex-col gap-2">
+          <legend class="font-body text-label-md text-light-on-surface mb-1" data-design-text-token="label-md">Consultation type</legend>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3 p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-light-primary">
+              <input type="radio" name="visitType" value="In-person visit" checked class="text-light-primary focus:ring-light-primary">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">In-person visit</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Meet at the clinic location</span>
+              </div>
+            </label>
+
+            <label class="flex items-center gap-3 p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-light-primary">
+              <input type="radio" name="visitType" value="Online consultation (Video)" class="text-light-primary focus:ring-light-primary">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Online consultation (Video)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Prototype screen only — video service not connected</span>
+              </div>
+            </label>
+          </div>
+        </fieldset>
+
+        <footer class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+          <a href="../patient-dashboard/PatientDashboard.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Cancel</span>
+          </a>
+          <button id="to-step-2" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Continue to date &amp; time</span>
+          </button>
+        </footer>
+      </section>
+
+      <!-- STEP 2: Date, Time Slot & Notes -->
+      <section id="step-panel-2" hidden aria-labelledby="step-2-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-6">
+        <div class="flex flex-col gap-1">
+          <h2 id="step-2-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Step 2: Choose date, time slot, and notes</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Unavailable slots are disabled to prevent double-booking.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Appointment date</span>
+            <input id="booking-date" type="date" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Reason for visit</span>
+            <input id="booking-reason" type="text" placeholder="Enter reason for visit" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+          </label>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Select an available time slot</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Greyed slots are already booked</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2.5">
+            <button type="button" data-slot="09:00 AM" class="slot-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="mono-sm">09:00 AM</span>
+            </button>
+            <button type="button" disabled aria-disabled="true" class="px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-high text-light-on-surface-variant font-mono text-mono-sm opacity-50 cursor-not-allowed line-through">
+              <span data-design-text-token="mono-sm">09:30 AM</span>
+            </button>
+            <button type="button" data-slot="10:00 AM" class="slot-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="mono-sm">10:00 AM</span>
+            </button>
+            <button type="button" data-slot="10:30 AM" class="slot-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="mono-sm">10:30 AM</span>
+            </button>
+            <button type="button" disabled aria-disabled="true" class="px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-high text-light-on-surface-variant font-mono text-mono-sm opacity-50 cursor-not-allowed line-through">
+              <span data-design-text-token="mono-sm">11:00 AM</span>
+            </button>
+            <button type="button" data-slot="02:00 PM" class="slot-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="mono-sm">02:00 PM</span>
+            </button>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Appointment notes (optional)</span>
+          <textarea id="booking-notes" rows="3" placeholder="Add appointment notes" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"></textarea>
+        </label>
+
+        <footer class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+          <button id="back-to-step-1" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Back</span>
+          </button>
+          <button id="to-step-3" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Review appointment</span>
+          </button>
+        </footer>
+      </section>
+
+      <!-- STEP 3: Review & Confirm -->
+      <section id="step-panel-3" hidden aria-labelledby="step-3-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-6">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h2 id="step-3-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Step 3: Review your appointment</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Check all details before confirming. You can edit any field before submitting.</p>
+          </div>
+          <button id="edit-from-review" type="button" class="inline-flex items-center justify-center px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Edit details</span>
+          </button>
+        </div>
+
+        <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-light-surface-container-low rounded-md p-5 border border-light-outline-variant">
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Doctor</dt>
+            <dd id="review-doctor" class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">[Doctor Name]</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Specialty</dt>
+            <dd id="review-specialty" class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">[Specialty]</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Consultation type</dt>
+            <dd id="review-type" class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">In-person visit</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Date &amp; time slot</dt>
+            <dd id="review-datetime" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">[Date] · [Time Slot]</dd>
+          </div>
+          <div class="sm:col-span-2 flex flex-col gap-0.5 pt-2 border-t border-light-outline-variant">
+            <dt class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Reason &amp; notes</dt>
+            <dd id="review-notes" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">[No notes added]</dd>
+          </div>
+        </dl>
+
+        <footer class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+          <button id="back-to-step-2" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Back</span>
+          </button>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="../patient-dashboard/PatientDashboard.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded text-light-error font-body text-label-lg hover:bg-light-error-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-error">
+              <span data-design-text-token="label-lg">Cancel</span>
+            </a>
+            <button id="confirm-booking-btn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-lg">Confirm booking</span>
+            </button>
+          </div>
+        </footer>
+      </section>
+
+      <!-- STEP 4: Confirmation State (Prototype) -->
+      <section id="step-panel-confirmed" hidden aria-labelledby="confirmed-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 shadow-sm flex flex-col items-start gap-5">
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md">Prototype confirmation</span>
+        </span>
+
+        <div class="flex flex-col gap-1">
+          <h2 id="confirmed-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Appointment preview confirmed</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            This is a UI prototype — no real appointment was saved and no reminders or video links were created.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button id="book-another-btn" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Book another appointment</span>
+          </button>
+          <a href="../patient-dashboard/PatientDashboard.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Return to dashboard</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest mt-auto">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-light-on-surface-variant">
+        <span data-design-text-token="body-sm">Harbor Health · UI Prototype Only (No backend storage, reminders, or video service connected)</span>
+        <div class="flex items-center gap-6">
+          <a href="#privacy" class="hover:text-light-primary focus-visible:outline-none focus-visible:underline">
+            <span data-design-text-token="body-sm">Privacy notice</span>
+          </a>
+          <a href="#help" class="hover:text-light-primary focus-visible:outline-none focus-visible:underline">
+            <span data-design-text-token="body-sm">User manual</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var selectedSlot = '';
+      var panels = [
+        document.getElementById('step-panel-1'),
+        document.getElementById('step-panel-2'),
+        document.getElementById('step-panel-3'),
+        document.getElementById('step-panel-confirmed')
+      ];
+      var tabs = [
+        document.getElementById('step-tab-1'),
+        document.getElementById('step-tab-2'),
+        document.getElementById('step-tab-3')
+      ];
+      var errorBanner = document.getElementById('booking-error-banner');
+      var errorText = document.getElementById('booking-error-text');
+
+      function showError(msg) {
+        if (errorBanner && errorText) {
+          errorText.textContent = msg;
+          errorBanner.hidden = false;
+        }
+      }
+
+      function clearError() {
+        if (errorBanner) errorBanner.hidden = true;
+      }
+
+      function goToStep(stepIdx) {
+        clearError();
+        panels.forEach(function (p, i) {
+          if (p) p.hidden = (i !== stepIdx);
+        });
+        tabs.forEach(function (t, i) {
+          if (!t) return;
+          if (i === stepIdx) {
+            t.className = 'w-full flex items-center gap-3 p-2.5 rounded bg-light-surface-variant text-light-primary text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+          } else {
+            t.className = 'w-full flex items-center gap-3 p-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+          }
+        });
+      }
+
+      function updateReview() {
+        var doc = document.getElementById('booking-doctor-name').value.trim() || '[Doctor Name]';
+        var spec = document.getElementById('booking-specialty').value || '[Specialty]';
+        var visitRadio = document.querySelector('input[name="visitType"]:checked');
+        var visitType = visitRadio ? visitRadio.value : 'In-person visit';
+        var dateVal = document.getElementById('booking-date').value || '[Date]';
+        var reasonVal = document.getElementById('booking-reason').value.trim();
+        var notesVal = document.getElementById('booking-notes').value.trim();
+
+        document.getElementById('review-doctor').textContent = doc;
+        document.getElementById('review-specialty').textContent = spec;
+        document.getElementById('review-type').textContent = visitType;
+        document.getElementById('review-datetime').textContent = dateVal + ' · ' + (selectedSlot || '[Time Slot]');
+        var combined = [reasonVal, notesVal].filter(Boolean).join(' — ');
+        document.getElementById('review-notes').textContent = combined || '[No notes added]';
+      }
+
+      document.querySelectorAll('.quick-doctor-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.getElementById('booking-doctor-name').value = btn.getAttribute('data-quick-doctor') || '';
+          document.getElementById('booking-specialty').value = btn.getAttribute('data-quick-specialty') || '';
+          clearError();
+        });
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedSlot = btn.getAttribute('data-slot') || '';
+          document.querySelectorAll('.slot-btn').forEach(function (other) {
+            other.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            other.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          });
+          btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          clearError();
+        });
+      });
+
+      document.getElementById('to-step-2').addEventListener('click', function () {
+        var doc = document.getElementById('booking-doctor-name').value.trim();
+        if (!doc) {
+          showError('Please enter a doctor name or select one of the placeholder options.');
+          return;
+        }
+        goToStep(1);
+      });
+
+      document.getElementById('back-to-step-1').addEventListener('click', function () {
+        goToStep(0);
+      });
+
+      document.getElementById('to-step-3').addEventListener('click', function () {
+        var dateVal = document.getElementById('booking-date').value;
+        if (!dateVal || !selectedSlot) {
+          showError('Please select a date and an available time slot before reviewing.');
+          return;
+        }
+        updateReview();
+        goToStep(2);
+      });
+
+      document.getElementById('back-to-step-2').addEventListener('click', function () {
+        goToStep(1);
+      });
+
+      document.getElementById('edit-from-review').addEventListener('click', function () {
+        goToStep(0);
+      });
+
+      document.getElementById('confirm-booking-btn').addEventListener('click', function () {
+        goToStep(3);
+      });
+
+      document.getElementById('book-another-btn').addEventListener('click', function () {
+        goToStep(0);
+      });
+
+      tabs.forEach(function (t, i) {
+        if (t) {
+          t.addEventListener('click', function () {
+            if (i === 2) updateReview();
+            goToStep(i);
+          });
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
